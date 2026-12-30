@@ -1,0 +1,17 @@
+{
+  "name": "report-helper",
+  "displayName": "课程实验报告助手",
+  "description": "Word 课程实验报告编写与审校助手：有课程模板时严格遵循模板，无模板时套用个人参考报告规范，并提供 P0–P3 清单自查与独立老师视角盲审。",
+  "version": "1.0.0",
+  "author": {
+    "name": "QuadFlameYu",
+    "url": "https://github.com/QuadFlameYu"
+  },
+  "homepage": "https://github.com/QuadFlameYu/report-helper",
+  "repository": "https://github.com/QuadFlameYu/report-helper",
+  "suggestedPrompts": [
+    "帮我按规范从头到尾检查这份实验报告，先给修改建议和老师视角盲审意见",
+    "按我的默认 Word 模板分章帮我写这份课程实验报告",
+    "参考课程模板帮我生成实验报告，并核对正文与实验数据是否一致"
+  ]
+}
